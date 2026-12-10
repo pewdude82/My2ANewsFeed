@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-09T22:49:48.629600+00:00",
+  "generated_at": "2026-12-10T11:43:06.771578+00:00",
   "item_count": 137,
   "items": [
+    {
+      "id": "94f3584d715e58a1",
+      "title": "Smith & Wesson Raises Forecast After Sales Jump More Than 20 Percent",
+      "link": "https://thereload.com/smith-wesson-raises-forecast-after-sales-jump-more-than-20-percent/",
+      "published": "2026-12-10T02:17:06+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "News",
+      "tldr": "One of America's largest gun makers reported a significant sales boost in its most recent quarter and boosted its full-year revenue projection."
+    },
+    {
+      "id": "9aa7c0af6481dede",
+      "title": "Was His Gun Permit Denied Over Who He Knew? #Shorts",
+      "link": "https://www.youtube.com/shorts/tcXZeXmoHME",
+      "published": "2026-12-10T01:46:30+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Was His Gun Permit Denied Over Who He Knew? #Shorts"
+    },
+    {
+      "id": "851af88c5db22c62",
+      "title": "BREAKING! Supreme Court Issuing Emergency Election Decision With Major Nationwide Implications!",
+      "link": "https://www.youtube.com/watch?v=rSAgNraXgEk",
+      "published": "2026-12-10T01:00:07+00:00",
+      "source_id": "armed-scholar",
+      "source_name": "Armed Scholar",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "BREAKING! Supreme Court Issuing Emergency Election Decision With Major Nationwide Implications!"
+    },
+    {
+      "id": "ff8da38139449bf9",
+      "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/7495",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Motion to reconsider laid on the table Agreed to without objection."
+    },
+    {
+      "id": "f4b494f456bc30be",
+      "title": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/11301",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Referred to the House Committee on Energy and Commerce."
+    },
+    {
+      "id": "58455980f71e749f",
+      "title": "Missouri: Gun Bills Prominently Featured in Pre-Filing Ahead of Legislative Session",
+      "link": "https://www.nraila.org/articles/20261209/missouri-gun-bills-prominently-featured-in-pre-filing-ahead-of-legislative-session",
+      "published": "2026-12-09T22:19:40+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "With the 2027 legislative session four weeks away, several firearms-related bills have already been pre-filed in both the House and Senate."
+    },
     {
       "id": "1b3775d48d570f4a",
       "title": "Was His Gun Permit Denied Over Local Politics? He’s Suing",
@@ -111,28 +177,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court Unanimous Ruling With Major Nationwide & Constitutional Implications Up For Expansion!"
-    },
-    {
-      "id": "4ee882b0633b9d30",
-      "title": "Protect Infant Formula from Contamination Act",
-      "link": "https://www.congress.gov/bill/119th-congress/hr/11176",
-      "published": "2026-12-09T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Referred to the House Committee on Energy and Commerce."
-    },
-    {
-      "id": "ddb8ae2075ad4b46",
-      "title": "Protect Infant Formula from Contamination Act",
-      "link": "https://www.congress.gov/bill/119th-congress/s/272",
-      "published": "2026-12-09T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Held at the desk."
     },
     {
       "id": "916052e501d0367d",
@@ -419,17 +463,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Griswold Family Christmas Giveaway Details Inside #giveaway #holiday #2ndamendment"
-    },
-    {
-      "id": "5c7cdf14a005ee2c",
-      "title": "This Is How They Silence You: The 'Red Flag' Law You Didn't Know About",
-      "link": "https://www.youtube.com/watch?v=qyMZtQKkxNU",
-      "published": "2026-12-06T20:11:45+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "This Is How They Silence You: The 'Red Flag' Law You Didn't Know About"
     },
     {
       "id": "270ac4010ad1ba12",
@@ -850,17 +883,6 @@
       "tldr": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!"
     },
     {
-      "id": "935f2feb9e7db262",
-      "title": "Democratic Senator Threatens to Pack Supreme Court if It Rules Against AR-15 Bans",
-      "link": "https://thereload.com/democratic-senator-threatens-to-pack-supreme-court-if-it-rules-against-ar-15-bans/",
-      "published": "2026-12-01T23:22:08+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "The Supreme Court of the United States (SCOTUS) is set to hear oral arguments in a Second Amendment challenge to Connecticut's AR-15 ban, and one senator has issued a stark warning about the outcome."
-    },
-    {
       "id": "6c5a9454a2c2276e",
       "title": "Da Nang Dick said what?",
       "link": "https://www.youtube.com/watch?v=61h0tQNTaXw",
@@ -969,17 +991,6 @@
       "source_type": "org",
       "category": "News",
       "tldr": "NRA-ILA has been reporting on it since the day after the election, and we will continue to call attention to the gun control bait and switch. After a campaign season in which gun control received…"
-    },
-    {
-      "id": "05da7fa2e51f9cc3",
-      "title": "Major NICS Database Breached",
-      "link": "https://www.nraila.org/articles/20261130/major-nics-database-breached",
-      "published": "2026-11-30T17:14:01+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "News",
-      "tldr": "It has sadly become commonplace to read headlines about unauthorized access to sensitive, personal data of individuals across the globe, and law-abiding gun owners are often the victims. Hackers have…"
     },
     {
       "id": "f8f91402c75cc4c5",
@@ -1134,17 +1145,6 @@
       "source_type": "org",
       "category": "Legislation",
       "tldr": "FOR IMMEDIATE RELEASE November 24, 2026 GOA Secures First Operation NFA Victory as Ohio Governor Signs SB 214 into Law Columbus, OH – Gun Owners of America (GOA) applauds Ohio Governor Mike DeWine…"
-    },
-    {
-      "id": "ba6ad945269f20de",
-      "title": "BREAKING! Supreme Court Decision To Permanently End \"Assault Weapon\" Bans Pushed To Be Thrown Out!",
-      "link": "https://www.youtube.com/watch?v=YopF1WSbDFg",
-      "published": "2026-11-24T01:00:02+00:00",
-      "source_id": "armed-scholar",
-      "source_name": "Armed Scholar",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "BREAKING! Supreme Court Decision To Permanently End \"Assault Weapon\" Bans Pushed To Be Thrown Out!"
     },
     {
       "id": "1ae07497d9d7cc0e",
