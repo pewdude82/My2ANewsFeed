@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-10T11:43:06.771578+00:00",
-  "item_count": 137,
+  "generated_at": "2026-12-11T04:51:24.465632+00:00",
+  "item_count": 127,
   "items": [
+    {
+      "id": "bdbc860e356c02ac",
+      "title": "Blumenthal Threatened the Justices Again. That's Not OK. #Shorts",
+      "link": "https://www.youtube.com/shorts/LHjyp7MyXW8",
+      "published": "2026-12-11T01:43:35+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Blumenthal Threatened the Justices Again. That's Not OK. #Shorts"
+    },
+    {
+      "id": "ca53ce81a9619de3",
+      "title": "DOJ Declines to Appeal Federal Switchblade Ban Decision",
+      "link": "https://thereload.com/doj-declines-to-appeal-federal-switchblade-ban-decision/",
+      "published": "2026-12-11T00:05:09+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "Court Case",
+      "tldr": "The Department of Justice (DOJ) has missed the deadline to continue defending the Federal Switchblade Act (FSA) in the Fifth Circuit."
+    },
+    {
+      "id": "ff8da38139449bf9",
+      "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/7495",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Motion to reconsider laid on the table Agreed to without objection."
+    },
+    {
+      "id": "c014eaf296977b82",
+      "title": "Government Permission to Exercise a RIGHT? Supreme Court Rules!",
+      "link": "https://www.youtube.com/watch?v=b7QbSG5apdQ",
+      "published": "2026-12-10T21:45:46+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Government Permission to Exercise a RIGHT? Supreme Court Rules!"
+    },
+    {
+      "id": "6ccb38670fe00e04",
+      "title": "CALIFORNIA WINS! 9th Circuit Upholds Open Carry Restrictions — CT AG Tong HELPED!",
+      "link": "https://www.youtube.com/watch?v=SELHYiUBB7g",
+      "published": "2026-12-10T21:00:34+00:00",
+      "source_id": "gun-guru",
+      "source_name": "Gun Guru",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "CALIFORNIA WINS! 9th Circuit Upholds Open Carry Restrictions — CT AG Tong HELPED!"
+    },
+    {
+      "id": "6e4bb6d9a5e4de7b",
+      "title": "New Gun Ban Test Incoming...",
+      "link": "https://www.youtube.com/shorts/5XD1UOAmElA",
+      "published": "2026-12-10T20:45:23+00:00",
+      "source_id": "atty-tom-grieve",
+      "source_name": "Atty Tom Grieve",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "New Gun Ban Test Incoming..."
+    },
+    {
+      "id": "96313dca4a0741ec",
+      "title": "Is \"Common Use\" in Trouble After the AR-15 Arguments? #Shorts",
+      "link": "https://www.youtube.com/shorts/szZ4T1VoaHw",
+      "published": "2026-12-10T19:12:42+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Is \"Common Use\" in Trouble After the AR-15 Arguments? #Shorts"
+    },
+    {
+      "id": "e679f7630e7dbe86",
+      "title": "Pennsylvania: Gun Owners Enter Unchartered Territory Facing Anti-Gun Trifecta",
+      "link": "https://www.nraila.org/articles/20261210/pennsylvania-gun-owners-enter-unchartered-territory-facing-anti-gun-trifecta",
+      "published": "2026-12-10T18:00:19+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "The Blue Tsunami that swept the November elections hit particularly hard in Pennsylvania as anti-gun majorities seized control of both chambers and the Governor’s Office."
+    },
+    {
+      "id": "24448c03e27967a1",
+      "title": "AR-15 Ban Is The Least Of Our Problems?!",
+      "link": "https://www.youtube.com/shorts/KCCI4LOKJx8",
+      "published": "2026-12-10T16:48:25+00:00",
+      "source_id": "atty-tom-grieve",
+      "source_name": "Atty Tom Grieve",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "AR-15 Ban Is The Least Of Our Problems?!"
+    },
+    {
+      "id": "6ee14a26604f9930",
+      "title": "Run Over by His Attacker—Then He Fired!",
+      "link": "https://www.youtube.com/watch?v=suLWWXubjd4",
+      "published": "2026-12-10T14:40:36+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Run Over by His Attacker—Then He Fired!"
+    },
     {
       "id": "94f3584d715e58a1",
       "title": "Smith & Wesson Raises Forecast After Sales Jump More Than 20 Percent",
@@ -34,17 +144,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "BREAKING! Supreme Court Issuing Emergency Election Decision With Major Nationwide Implications!"
-    },
-    {
-      "id": "ff8da38139449bf9",
-      "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
-      "link": "https://www.congress.gov/bill/119th-congress/hr/7495",
-      "published": "2026-12-10T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Motion to reconsider laid on the table Agreed to without objection."
     },
     {
       "id": "f4b494f456bc30be",
@@ -311,17 +410,6 @@
       "tldr": "HUGE ANNOUNCEMENT: It's Time To Teach Our Kids The Truth"
     },
     {
-      "id": "8c17c3e9cf5551e8",
-      "title": "You Can't Blame the Filibuster for a Vote That Never Happened #Shorts",
-      "link": "https://www.youtube.com/shorts/XmbW-ISNktA",
-      "published": "2026-12-07T18:35:38+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "You Can't Blame the Filibuster for a Vote That Never Happened #Shorts"
-    },
-    {
       "id": "dc6cfa50a3cf2240",
       "title": "Something Unexpected Just Happened at the Supreme Court… Every Gun Owner Should Hear This",
       "link": "https://www.youtube.com/watch?v=cMeHXvUWYxY",
@@ -388,17 +476,6 @@
       "tldr": "It’s a law of nature, like gravity or Newtonian motion. As surely as day follows night, actual or threatened new gun control bans or restrictions drive up gun sales and boost gun ownership in America."
     },
     {
-      "id": "eee9102647d0ff24",
-      "title": "Republicans Just Killed Concealed Carry Reciprocity",
-      "link": "https://www.youtube.com/watch?v=Z1rGZN9V-RY",
-      "published": "2026-12-07T15:01:41+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Republicans Just Killed Concealed Carry Reciprocity"
-    },
-    {
       "id": "004f5e36a2111de7",
       "title": "DANIEL DEFENSE RENEWS SAF CORPORATE PARTNERSHIP AT THE PLATINUM LEVEL",
       "link": "https://saf.org/daniel-defense-renews-saf-corporate-partnership-at-the-platinum-level/",
@@ -432,17 +509,6 @@
       "tldr": "by Lee Williams The FBI actually investigated whether Jordan Derrick created a Weapon of Mass Destruction, or WMD, in the laboratory of his small Missouri farm. Derrick says he was “absolutely…"
     },
     {
-      "id": "22032a41624d84d9",
-      "title": "Concord Just Voted for a Red Flag on Free Speech #Shorts",
-      "link": "https://www.youtube.com/shorts/k6Un_J4PqKo",
-      "published": "2026-12-07T01:36:10+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Concord Just Voted for a Red Flag on Free Speech #Shorts"
-    },
-    {
       "id": "ee3ddf4aa9f01fc1",
       "title": "Supreme Court Issues Unanimous Ruling In Constitutional & 4th Amendment Fight But Expansion Denied!",
       "link": "https://www.youtube.com/watch?v=ukchu4Sn3mI",
@@ -452,17 +518,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court Issues Unanimous Emergency Denial Order With Major Nationwide Implications"
-    },
-    {
-      "id": "fe4110fafd40daa3",
-      "title": "Griswold Family Christmas Giveaway Details Inside #giveaway #holiday #2ndamendment",
-      "link": "https://www.youtube.com/shorts/HcnWHl8oQXw",
-      "published": "2026-12-07T00:27:31+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Griswold Family Christmas Giveaway Details Inside #giveaway #holiday #2ndamendment"
     },
     {
       "id": "270ac4010ad1ba12",
@@ -784,17 +839,6 @@
       "tldr": "\"The Ordinary Glock Has Fewer Than 10 Rounds\" ... What Did She Just Say!"
     },
     {
-      "id": "dc64a39fc010f58f",
-      "title": "They Would Have Banned Revolvers | Supreme Court AR-15 Ban",
-      "link": "https://www.youtube.com/shorts/sbHCryVOj5o",
-      "published": "2026-12-03T13:47:01+00:00",
-      "source_id": "atty-tom-grieve",
-      "source_name": "Atty Tom Grieve",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "They Would Have Banned Revolvers | Supreme Court AR-15 Ban"
-    },
-    {
       "id": "f08899f9deb194c1",
       "title": "🔴 LIVE: Supreme Court Hears AR-15 Ban Cases | Khaya v. Cook County & Grant v. Higgins",
       "link": "https://www.youtube.com/watch?v=BardOLBvLKA",
@@ -804,28 +848,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "🔴 LIVE: Supreme Court Hears AR-15 Ban Cases | Khaya v. Cook County & Grant v. Higgins"
-    },
-    {
-      "id": "3867e2fb79311c4a",
-      "title": "Supreme Court Grapples With AR-15 Bans as Activists Rally Outside",
-      "link": "https://thereload.com/supreme-court-grapples-with-ar-15-bans-as-activists-rally-outside/",
-      "published": "2026-12-03T02:01:10+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "Washington, DC -- As the December chill burned off and the Supreme Court deliberated on whether AR-15 bans violate the Second Amendment, demonstrators chanted and cheered for one side of the fight or…"
-    },
-    {
-      "id": "2047cb2e446dabc3",
-      "title": "Every AR-15 Ban Argument Destroyed",
-      "link": "https://www.youtube.com/shorts/eaSie_B6ZfY",
-      "published": "2026-12-03T01:16:59+00:00",
-      "source_id": "atty-tom-grieve",
-      "source_name": "Atty Tom Grieve",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Every AR-15 Ban Argument Destroyed"
     },
     {
       "id": "37cc36856233fa11",
@@ -892,17 +914,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Da Nang Dick said what?"
-    },
-    {
-      "id": "4cc39e1642ba592b",
-      "title": "NC: LAST CHANCE – Make the House Vote on SB 50 – Freedom to Carry",
-      "link": "https://www.gunowners.org/nc12012026/",
-      "published": "2026-12-01T18:42:07+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "The window to pass constitutional carry in North Carolina is closing, and it may not open again for years. The Senate already did its job. In July 2025, it voted 30–19 to override Governor Josh…"
     },
     {
       "id": "cf3cdd82e8570efc",
@@ -980,17 +991,6 @@
       "source_type": "org",
       "category": "News",
       "tldr": "The United Kingdom was once the most powerful empire in the world, and lances, pikes, swords, and bayonets symbolized its national might. Now, however, its leadership frets about its mostly disarmed…"
-    },
-    {
-      "id": "6a67064b99a6bed1",
-      "title": "More Bait and Switch: Newly Elected Lawmakers Giddily Unveil Gun Control Agendas",
-      "link": "https://www.nraila.org/articles/20261130/more-bait-and-switch-newly-elected-lawmakers-giddily-unveil-gun-control-agendas",
-      "published": "2026-11-30T17:19:00+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "News",
-      "tldr": "NRA-ILA has been reporting on it since the day after the election, and we will continue to call attention to the gun control bait and switch. After a campaign season in which gun control received…"
     },
     {
       "id": "f8f91402c75cc4c5",
@@ -1081,17 +1081,6 @@
       "tldr": "Gun-Rights Groups Fight DOJ Over the National Parks Gun Ban as Ohio Shatters Its NFA Mirror Law"
     },
     {
-      "id": "a2e1e6cf2114286b",
-      "title": "Your Black Friday GOA Member Benefits Are Here",
-      "link": "https://www.gunowners.org/112726/",
-      "published": "2026-11-27T13:00:00+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Court Case",
-      "tldr": "Please enjoy an extra special edition of your GOA member benefits newsletter this Black Friday! While your GOA membership includes you in our lawsuit injunctions, and your membership dues fuel the…"
-    },
-    {
       "id": "566067d3012a7d4c",
       "title": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!",
       "link": "https://www.youtube.com/watch?v=qDiJCSk1E5Q",
@@ -1123,28 +1112,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court Issues 9-0 Unanimous Ruling Leading To Major Nationwide & Constitutional Implications!"
-    },
-    {
-      "id": "a802ac1d095db206",
-      "title": "NCIC Was Hacked, Let’s Delete The Registry",
-      "link": "https://www.gunowners.org/112426/",
-      "published": "2026-11-24T18:59:19+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "News",
-      "tldr": "Last Friday, news broke that The FBI’s National Crime Information Center, NCIC, a database the FBI uses to share information with state and local law enforcement agencies about criminal…"
-    },
-    {
-      "id": "4dfda790fc8900b8",
-      "title": "GOA Secures First Operation NFA Victory as Ohio Governor Signs SB 214 into Law",
-      "link": "https://www.gunowners.org/goa-secures-first-operation-nfa-victory-as-ohio-governor-signs-sb-214-into-law/",
-      "published": "2026-11-24T16:59:32+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "FOR IMMEDIATE RELEASE November 24, 2026 GOA Secures First Operation NFA Victory as Ohio Governor Signs SB 214 into Law Columbus, OH – Gun Owners of America (GOA) applauds Ohio Governor Mike DeWine…"
     },
     {
       "id": "1ae07497d9d7cc0e",
@@ -1191,28 +1158,6 @@
       "tldr": "CCDL at SCOTUS, Gun Control & WWIII Fears | Gun Guru Live"
     },
     {
-      "id": "92a1f548b4685290",
-      "title": "THIS WEEK IN THE FIGHT FOR YOUR 2A RIGHTS!",
-      "link": "https://www.gunowners.org/112126-2/",
-      "published": "2026-11-21T14:46:18+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Court Case",
-      "tldr": "This week, GOA testified before the Congress on the massive growth of ATF’s illegal registry… Also, the Supreme Court cited GOA’s Antonyuk case in a warning against anti-gun judges upholding…"
-    },
-    {
-      "id": "2932bb393c1b6d1e",
-      "title": "Gun Owners of America and Silencer Shop Launch “Operation NFA” to Expand Second Amendment Protections Nationwide",
-      "link": "https://www.gunowners.org/gun-owners-of-america-and-silencer-shop-launch-operation-nfa-to-expand-second-amendment-protections-nationwide/",
-      "published": "2026-11-19T19:34:03+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "News",
-      "tldr": "FOR IMMEDIATE RELEASE November 19, 2026 Gun Owners of America and Silencer Shop Launch “Operation NFA” to Expand Second Amendment Protections Nationwide Springfield, VA – Gun Owners of America (GOA)…"
-    },
-    {
       "id": "6b5ae7d67d1fc8f8",
       "title": "Can Civilians Handle the AR 15? A Veteran's Argument Examined",
       "link": "https://www.youtube.com/watch?v=-vO0OgDXnHA",
@@ -1222,17 +1167,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Can Civilians Handle the AR 15? A Veteran's Argument Examined"
-    },
-    {
-      "id": "608ccfe8e608b7b1",
-      "title": "Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry",
-      "link": "https://www.gunowners.org/gun-owners-of-americas-aidan-johnston-to-testify-before-congress-on-atfs-illegal-gun-registry/",
-      "published": "2026-11-18T16:36:29+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "FOR IMMEDIATE RELEASE November 18, 2026 Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry Springfield, VA – Gun Owners of America (GOA) is proud to…"
     },
     {
       "id": "e220224014401ed0",
@@ -1279,39 +1213,6 @@
       "tldr": "2026 Blue Tsunami: What's Next for Connecticut Gun Owners? | 2A Roundtable"
     },
     {
-      "id": "161e61327690fa62",
-      "title": "OH: SB 214 Heads to Governor DeWine’s Desk!",
-      "link": "https://www.gunowners.org/oh11102016-2/",
-      "published": "2026-11-10T22:09:29+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "SB 214 Passes the Senate on a Concurrence Vote! It now heads to Governor Mike DeWine’s desk! The Ohio Senate just passed SB 214 on a concurrence vote 21-9! This means the bill is headed to the desk…"
-    },
-    {
-      "id": "cbffd7a33b5408d1",
-      "title": "OH: Public Safety Committee Advances SB 214 with GOA’s Amendments",
-      "link": "https://www.gunowners.org/oh11102026/",
-      "published": "2026-11-10T16:01:49+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "Urge Your Representative to VOTE YES on the Floor TODAY The House Public Safety Committee has passed Senate Bill 214 with our amendments! GOA sincerely thanks the committee for moving this bill…"
-    },
-    {
-      "id": "3293479cce8cb9a6",
-      "title": "GOA Celebrates 50 Years of No-Compromise Fighting for Gun Rights",
-      "link": "https://www.gunowners.org/goa-celebrates-50-years-of-no-compromise-fighting-for-gun-rights/",
-      "published": "2026-11-09T18:21:39+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "FOR IMMEDIATE RELEASE November 9, 2026 GOA Celebrates 50 Years of No-Compromise Fighting for Gun Rights Springfield, VA – Gun Owners of America (GOA) is celebrating 50 years of standing for the…"
-    },
-    {
       "id": "f5dcf98fec8b1411",
       "title": "Olight PL-X GL Unboxing | First Look at the Pistol Light #Shorts",
       "link": "https://www.youtube.com/shorts/_t95L8pjFSY",
@@ -1332,17 +1233,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "BREAKING: Cook County Tries to KILL Its SCOTUS Gun Case! Democrats Take Control & 2A Under Attack!"
-    },
-    {
-      "id": "335b56351029d474",
-      "title": "DOJ Gun Rights Restoration Opens November 4! Who Qualifies & How to Apply?",
-      "link": "https://www.youtube.com/watch?v=D9bOYv6nPi0",
-      "published": "2026-11-03T19:00:32+00:00",
-      "source_id": "gun-guru",
-      "source_name": "Gun Guru",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "DOJ Gun Rights Restoration Opens November 4! Who Qualifies & How to Apply?"
     },
     {
       "id": "69ecefed6aca2971",
