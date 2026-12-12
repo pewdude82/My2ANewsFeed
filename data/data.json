@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-11T04:51:24.465632+00:00",
-  "item_count": 127,
+  "generated_at": "2026-12-12T00:53:42.817493+00:00",
+  "item_count": 135,
   "items": [
+    {
+      "id": "75e8a038462a8e67",
+      "title": "Our Trip Inside the ATF's National Tracing Center and Reference Gun Collection",
+      "link": "https://www.youtube.com/watch?v=HU-NtyZJy7E",
+      "published": "2026-12-11T23:19:09+00:00",
+      "source_id": "the-reload-youtube",
+      "source_name": "The Reload (YouTube)",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Our Trip Inside the ATF's National Tracing Center and Reference Gun Collection"
+    },
+    {
+      "id": "310b82ecfe7f0f08",
+      "title": "Court Says You Have NO 2A Right to a Suppressor!",
+      "link": "https://www.youtube.com/watch?v=kQ2V4TCWtLs",
+      "published": "2026-12-11T22:32:00+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Court Says You Have NO 2A Right to a Suppressor!"
+    },
+    {
+      "id": "64d623233c9b89d5",
+      "title": "OH: Gov. DeWine VETOES Pro 2A Bill – Tell Leadership to Override Before Time Runs Out!",
+      "link": "https://www.gunowners.org/oh-gov-dewine-vetoes-pro-2a-bill-tell-leadership-to-override-before-time-runs-out/",
+      "published": "2026-12-11T21:13:11+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Governor Mike DeWine just vetoed Senate Bill 278, the Freedom to Carry Act. In one of his last acts in office, he blocked significant pro-gun reform. The fight isn’t over. The General Assembly can…"
+    },
+    {
+      "id": "59bfbb7592c0c233",
+      "title": "AR15s Safe? ... BUT Your Magazines May Not Be!",
+      "link": "https://www.youtube.com/shorts/lBrf8DrjsbI",
+      "published": "2026-12-11T20:45:25+00:00",
+      "source_id": "atty-tom-grieve",
+      "source_name": "Atty Tom Grieve",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "AR15s Safe? ... BUT Your Magazines May Not Be!"
+    },
+    {
+      "id": "95cea1e1e694405e",
+      "title": "Ohio: Governor Vetoes Strengthened Preemption Bill with New Carry Provisions",
+      "link": "https://www.nraila.org/articles/20261211/ohio-governor-vetoes-strengthened-preemption-bill-with-new-carry-provisions",
+      "published": "2026-12-11T20:29:28+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Governor Mike DeWine has vetoed SB 278, a bill to strengthen preemption, expand carry and make improvements to transporting firearms. The General Assembly can override the veto with a three-fifths…"
+    },
+    {
+      "id": "5070b55eba03a7d7",
+      "title": "Cops Say They Have A Warrant But Won't Show It",
+      "link": "https://www.youtube.com/shorts/tI_AZBUPJ2U",
+      "published": "2026-12-11T18:43:02+00:00",
+      "source_id": "atty-tom-grieve",
+      "source_name": "Atty Tom Grieve",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Cops Say They Have A Warrant But Won't Show It"
+    },
+    {
+      "id": "79c96f7e580e6ccb",
+      "title": "Oregon's Lone Dissent Gets Permit-to-Buy Exactly Right #Shorts",
+      "link": "https://www.youtube.com/shorts/OUbIBEbmUqw",
+      "published": "2026-12-11T18:41:45+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Oregon's Lone Dissent Gets Permit-to-Buy Exactly Right #Shorts"
+    },
+    {
+      "id": "399cd7316ecf9d29",
+      "title": "The Fight for Tate Adamiak: How You Can Help Right Now",
+      "link": "https://www.youtube.com/watch?v=ThYsU6GEjQw",
+      "published": "2026-12-11T18:37:34+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "The Fight for Tate Adamiak: How You Can Help Right Now"
+    },
+    {
+      "id": "f084135f3cfce389",
+      "title": "The Supreme Court Already Ruled on This...So Why Is It Still Banned?",
+      "link": "https://www.youtube.com/watch?v=m-Wwr0dMp4w",
+      "published": "2026-12-11T15:00:03+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "The Supreme Court Already Ruled on This...So Why Is It Still Banned?"
+    },
+    {
+      "id": "c7ef3f1c575bc6f9",
+      "title": "Bloomberg Cash Boosted Everytown’s Midterm Election Spending to Near $50 Million [Member Exclusive]",
+      "link": "https://thereload.com/bloomberg-cash-boosted-everytowns-midterm-election-spending-to-near-50-million-member-exclusive/",
+      "published": "2026-12-11T10:02:20+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "News",
+      "tldr": "Michael Bloomberg spent even bigger in the midterm elections than previously known."
+    },
+    {
+      "id": "e6361b9cae220556",
+      "title": "Newsletter: Ninth Circuit Upholds California Gun Law Tainted By Racism",
+      "link": "https://thereload.com/newsletter-ninth-circuit-upholds-california-gun-law-tainted-by-racism/",
+      "published": "2026-12-11T10:00:49+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "Court Case",
+      "tldr": "Plus, we've got leading Second Amendment scholar David Kopel on the podcast to examine oral arguments in the Supreme Court's AR-15 case."
+    },
+    {
+      "id": "a7c9d28ab32de3d0",
+      "title": "Jordan Derrick’s Multiple Sclerosis untreated, worsening in county jail",
+      "link": "https://saf.org/jordan-derricks-multiple-sclerosis-untreated-worsening-in-county-jail/",
+      "published": "2026-12-11T08:36:28+00:00",
+      "source_id": "saf",
+      "source_name": "Second Amendment Foundation",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "by Lee Williams The last time Jordan Derrick suffered a severe attack from his Multiple Sclerosis it was like he had a severe stroke, his wife Phoebe Derrick says. The entire left side of his body…"
+    },
     {
       "id": "bdbc860e356c02ac",
       "title": "Blumenthal Threatened the Justices Again. That's Not OK. #Shorts",
@@ -23,17 +155,6 @@
       "source_type": "journalism",
       "category": "Court Case",
       "tldr": "The Department of Justice (DOJ) has missed the deadline to continue defending the Federal Switchblade Act (FSA) in the Fifth Circuit."
-    },
-    {
-      "id": "ff8da38139449bf9",
-      "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
-      "link": "https://www.congress.gov/bill/119th-congress/hr/7495",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Motion to reconsider laid on the table Agreed to without objection."
     },
     {
       "id": "c014eaf296977b82",
@@ -144,17 +265,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "BREAKING! Supreme Court Issuing Emergency Election Decision With Major Nationwide Implications!"
-    },
-    {
-      "id": "f4b494f456bc30be",
-      "title": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
-      "link": "https://www.congress.gov/bill/119th-congress/hr/11301",
-      "published": "2026-12-10T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Referred to the House Committee on Energy and Commerce."
     },
     {
       "id": "58455980f71e749f",
@@ -344,28 +454,6 @@
       "tldr": "BELLEVUE, Wash. — Dec. 8, 2026 — The Second Amendment Foundation (SAF) and its partners have filed a motion for summary judgment in Poway Weapons & Gear v. Gonzales, its lawsuit challenging…"
     },
     {
-      "id": "7b22b1ba99d1090c",
-      "title": "Since When Does Someone Else’s Round Count Limit My Second Amendment Rights?",
-      "link": "https://www.youtube.com/watch?v=ioppOUNRZm0",
-      "published": "2026-12-08T14:47:27+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Since When Does Someone Else’s Round Count Limit My Second Amendment Rights?"
-    },
-    {
-      "id": "70113633b5fa062f",
-      "title": "State Border Guards? That's the Standing Army the Founders Warned About #Shorts",
-      "link": "https://www.youtube.com/shorts/fIQlJAaeVQs",
-      "published": "2026-12-08T02:04:01+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "State Border Guards? That's the Standing Army the Founders Warned About #Shorts"
-    },
-    {
       "id": "489a9eec97659b73",
       "title": "Unanimous Suppressor & NFA Ruling Drops Immediately After Bad Precedent Trap! SCOTUS Review Sought!",
       "link": "https://www.youtube.com/watch?v=Yq1EnMJu9HU",
@@ -386,28 +474,6 @@
       "source_type": "org",
       "category": "Legislation",
       "tldr": "Today, December 7, the California Legislature convened for the start of the 2027–2028 legislative session. While lawmakers will not return for regular legislative business until January 2027, today…"
-    },
-    {
-      "id": "c074a08e4aac3b0e",
-      "title": "State Border Guards?!? The View vs. 2A",
-      "link": "https://www.youtube.com/watch?v=GllGZbrZshc",
-      "published": "2026-12-07T21:30:04+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "State Border Guards?!? The View vs. 2A"
-    },
-    {
-      "id": "2f877fc5e9c7d1fc",
-      "title": "HUGE ANNOUNCEMENT: It's Time To Teach Our Kids The Truth",
-      "link": "https://www.youtube.com/watch?v=VtbduvTIAqw",
-      "published": "2026-12-07T19:50:57+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "HUGE ANNOUNCEMENT: It's Time To Teach Our Kids The Truth"
     },
     {
       "id": "dc6cfa50a3cf2240",
@@ -707,17 +773,6 @@
       "tldr": "She Said AR-15s Are Too Powerful To Hunt With | Supreme Court Hearing"
     },
     {
-      "id": "c49bf0f8ac3df16e",
-      "title": "Analysis: High Court Appears Ready to Reject AR-15 Bans, Not Necessarily All Limits",
-      "link": "https://thereload.com/analysis-high-court-appears-ready-to-reject-ar-15-bans-not-necessarily-all-limits/",
-      "published": "2026-12-03T22:55:34+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "After oral arguments in Khaya v. Cook County, it seems likely that the Supreme Court will reject broad bans on ownership of the AR-15 and similar semi-automatic rifles. It's less clear where it might…"
-    },
-    {
       "id": "effbe8c539b4279e",
       "title": "Every Gun Since The 1700s Are Too Dangerous | Supreme Court AR-15 Hearing",
       "link": "https://www.youtube.com/shorts/r2SSUVXCX6w",
@@ -727,17 +782,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Every Gun Since The 1700s Are Too Dangerous | Supreme Court AR-15 Hearing"
-    },
-    {
-      "id": "fa10afcf39941d02",
-      "title": "Gun Sales Spike After Midterms",
-      "link": "https://thereload.com/gun-sales-spike-after-midterms/",
-      "published": "2026-12-03T21:45:07+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "News",
-      "tldr": "Background checks for firearm purchases rose sharply last month compared to the same time last year, according to new data from the National Shooting Sports Foundation (NSSF), signaling that gun…"
     },
     {
       "id": "b7c211f075a9576c",
@@ -806,17 +850,6 @@
       "tldr": "88 Million Gun Owners Don't Matter? (Supreme Court AR-15 Hearing)"
     },
     {
-      "id": "dd3f36d4b7a68d5d",
-      "title": "Update: The AR-15 Hearing Just Exposed What's Coming for Your Magazines",
-      "link": "https://www.youtube.com/watch?v=Vm7uEL8pB4A",
-      "published": "2026-12-03T17:12:30+00:00",
-      "source_id": "atty-tom-grieve",
-      "source_name": "Atty Tom Grieve",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Supreme Court Faces AR-15 Ban… BUT Your Magazines Could Be Next"
-    },
-    {
       "id": "e28125de7c85f55a",
       "title": "Virginia: Anti-Gun Attorney General Abruptly Ends All Concealed Carry Reciprocity Agreements",
       "link": "https://www.nraila.org/articles/20261203/virginia-anti-gun-attorney-general-abruptly-ends-all-concealed-carry-reciprocity-agreements",
@@ -826,17 +859,6 @@
       "source_type": "org",
       "category": "News",
       "tldr": "Yet another element of the Virginia's 2026 anti-gun agenda has been activated."
-    },
-    {
-      "id": "07ec1e28958ffdb8",
-      "title": "\"The Ordinary Glock Has Fewer Than 10 Rounds\" ... What Did She Just Say!",
-      "link": "https://www.youtube.com/shorts/b3OUfbhqM8Q",
-      "published": "2026-12-03T16:09:58+00:00",
-      "source_id": "atty-tom-grieve",
-      "source_name": "Atty Tom Grieve",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "\"The Ordinary Glock Has Fewer Than 10 Rounds\" ... What Did She Just Say!"
     },
     {
       "id": "f08899f9deb194c1",
@@ -916,6 +938,17 @@
       "tldr": "Da Nang Dick said what?"
     },
     {
+      "id": "4cc39e1642ba592b",
+      "title": "NC: LAST CHANCE – Make the House Vote on SB 50 – Freedom to Carry",
+      "link": "https://www.gunowners.org/nc12012026/",
+      "published": "2026-12-01T18:42:07+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "The window to pass constitutional carry in North Carolina is closing, and it may not open again for years. The Senate already did its job. In July 2025, it voted 30–19 to override Governor Josh…"
+    },
+    {
       "id": "cf3cdd82e8570efc",
       "title": "Illinois: Restrictive FOID Package Heads to House",
       "link": "https://www.nraila.org/articles/20261201/illinois-restrictive-foid-package-heads-to-house",
@@ -980,17 +1013,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Olight PL X GL: Is This 3 in 1 Actually Any Good? | Hands On Review"
-    },
-    {
-      "id": "4d7675ce07e4d533",
-      "title": "British Reach New Lows of Infantilization with Plan to License Knife Dealers",
-      "link": "https://www.nraila.org/articles/20261130/british-reach-new-lows-of-infantilization-with-plan-to-license-knife-dealers",
-      "published": "2026-11-30T17:22:49+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "News",
-      "tldr": "The United Kingdom was once the most powerful empire in the world, and lances, pikes, swords, and bayonets symbolized its national might. Now, however, its leadership frets about its mostly disarmed…"
     },
     {
       "id": "f8f91402c75cc4c5",
@@ -1081,6 +1103,17 @@
       "tldr": "Gun-Rights Groups Fight DOJ Over the National Parks Gun Ban as Ohio Shatters Its NFA Mirror Law"
     },
     {
+      "id": "a2e1e6cf2114286b",
+      "title": "Your Black Friday GOA Member Benefits Are Here",
+      "link": "https://www.gunowners.org/112726/",
+      "published": "2026-11-27T13:00:00+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "Please enjoy an extra special edition of your GOA member benefits newsletter this Black Friday! While your GOA membership includes you in our lawsuit injunctions, and your membership dues fuel the…"
+    },
+    {
       "id": "566067d3012a7d4c",
       "title": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!",
       "link": "https://www.youtube.com/watch?v=qDiJCSk1E5Q",
@@ -1092,17 +1125,6 @@
       "tldr": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!"
     },
     {
-      "id": "f2d8e7df842bd1c8",
-      "title": "FACT SHEET PROVIDES GUIDE TO SUPREME COURT’S SECOND AMENDMENT CASES AHEAD OF ORAL ARGUMENT",
-      "link": "https://saf.org/fact-sheet-provides-guide-to-supreme-courts-second-amendment-cases-ahead-of-oral-argument/",
-      "published": "2026-11-25T14:54:40+00:00",
-      "source_id": "saf",
-      "source_name": "Second Amendment Foundation",
-      "source_type": "org",
-      "category": "Court Case",
-      "tldr": "BELLEVUE, Wash. — Nov. 25, 2026 — In exactly one week from today on Wednesday, Dec. 2, the U.S. Supreme Court will hear oral argument in the Second Amendment Foundation’s two “assault weapons” ban…"
-    },
-    {
       "id": "9517cc8f873fe898",
       "title": "Supreme Court Issues 9-0 Unanimous Ruling Leading To Major Nationwide & Constitutional Implications!",
       "link": "https://www.youtube.com/watch?v=tH5VtrPCahk",
@@ -1112,6 +1134,28 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court Issues 9-0 Unanimous Ruling Leading To Major Nationwide & Constitutional Implications!"
+    },
+    {
+      "id": "a802ac1d095db206",
+      "title": "NCIC Was Hacked, Let’s Delete The Registry",
+      "link": "https://www.gunowners.org/112426/",
+      "published": "2026-11-24T18:59:19+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "Last Friday, news broke that The FBI’s National Crime Information Center, NCIC, a database the FBI uses to share information with state and local law enforcement agencies about criminal…"
+    },
+    {
+      "id": "4dfda790fc8900b8",
+      "title": "GOA Secures First Operation NFA Victory as Ohio Governor Signs SB 214 into Law",
+      "link": "https://www.gunowners.org/goa-secures-first-operation-nfa-victory-as-ohio-governor-signs-sb-214-into-law/",
+      "published": "2026-11-24T16:59:32+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "FOR IMMEDIATE RELEASE November 24, 2026 GOA Secures First Operation NFA Victory as Ohio Governor Signs SB 214 into Law Columbus, OH – Gun Owners of America (GOA) applauds Ohio Governor Mike DeWine…"
     },
     {
       "id": "1ae07497d9d7cc0e",
@@ -1136,17 +1180,6 @@
       "tldr": "Did SCOTUS Misquote Second Amendment History or Is the New York Times Wrong? (Ft. Jonathan Adler)"
     },
     {
-      "id": "a4e71f0a6df61028",
-      "title": "Is the 2A Common Use Standard Arbitrary?",
-      "link": "https://www.youtube.com/shorts/t9e-7KsjicM",
-      "published": "2026-11-23T00:14:12+00:00",
-      "source_id": "the-reload-youtube",
-      "source_name": "The Reload (YouTube)",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Is the 2A Common Use Standard Arbitrary?"
-    },
-    {
       "id": "de907a00c1e62726",
       "title": "CCDL at SCOTUS, Gun Control & WWIII Fears | Gun Guru Live",
       "link": "https://www.youtube.com/watch?v=jwu01JirKKs",
@@ -1158,6 +1191,28 @@
       "tldr": "CCDL at SCOTUS, Gun Control & WWIII Fears | Gun Guru Live"
     },
     {
+      "id": "92a1f548b4685290",
+      "title": "THIS WEEK IN THE FIGHT FOR YOUR 2A RIGHTS!",
+      "link": "https://www.gunowners.org/112126-2/",
+      "published": "2026-11-21T14:46:18+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "This week, GOA testified before the Congress on the massive growth of ATF’s illegal registry… Also, the Supreme Court cited GOA’s Antonyuk case in a warning against anti-gun judges upholding…"
+    },
+    {
+      "id": "2932bb393c1b6d1e",
+      "title": "Gun Owners of America and Silencer Shop Launch “Operation NFA” to Expand Second Amendment Protections Nationwide",
+      "link": "https://www.gunowners.org/gun-owners-of-america-and-silencer-shop-launch-operation-nfa-to-expand-second-amendment-protections-nationwide/",
+      "published": "2026-11-19T19:34:03+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "FOR IMMEDIATE RELEASE November 19, 2026 Gun Owners of America and Silencer Shop Launch “Operation NFA” to Expand Second Amendment Protections Nationwide Springfield, VA – Gun Owners of America (GOA)…"
+    },
+    {
       "id": "6b5ae7d67d1fc8f8",
       "title": "Can Civilians Handle the AR 15? A Veteran's Argument Examined",
       "link": "https://www.youtube.com/watch?v=-vO0OgDXnHA",
@@ -1167,6 +1222,17 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Can Civilians Handle the AR 15? A Veteran's Argument Examined"
+    },
+    {
+      "id": "608ccfe8e608b7b1",
+      "title": "Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry",
+      "link": "https://www.gunowners.org/gun-owners-of-americas-aidan-johnston-to-testify-before-congress-on-atfs-illegal-gun-registry/",
+      "published": "2026-11-18T16:36:29+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "FOR IMMEDIATE RELEASE November 18, 2026 Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry Springfield, VA – Gun Owners of America (GOA) is proud to…"
     },
     {
       "id": "e220224014401ed0",
@@ -1211,6 +1277,28 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "2026 Blue Tsunami: What's Next for Connecticut Gun Owners? | 2A Roundtable"
+    },
+    {
+      "id": "161e61327690fa62",
+      "title": "OH: SB 214 Heads to Governor DeWine’s Desk!",
+      "link": "https://www.gunowners.org/oh11102016-2/",
+      "published": "2026-11-10T22:09:29+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "SB 214 Passes the Senate on a Concurrence Vote! It now heads to Governor Mike DeWine’s desk! The Ohio Senate just passed SB 214 on a concurrence vote 21-9! This means the bill is headed to the desk…"
+    },
+    {
+      "id": "cbffd7a33b5408d1",
+      "title": "OH: Public Safety Committee Advances SB 214 with GOA’s Amendments",
+      "link": "https://www.gunowners.org/oh11102026/",
+      "published": "2026-11-10T16:01:49+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Urge Your Representative to VOTE YES on the Floor TODAY The House Public Safety Committee has passed Senate Bill 214 with our amendments! GOA sincerely thanks the committee for moving this bill…"
     },
     {
       "id": "f5dcf98fec8b1411",
