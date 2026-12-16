@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-16T09:00:08.918980+00:00",
-  "item_count": 120,
+  "generated_at": "2026-12-16T20:28:13.090276+00:00",
+  "item_count": 137,
   "items": [
+    {
+      "id": "61b35983185bf461",
+      "title": "Constitutional Carry DEAD in North Carolina?! 7 Republicans Just Killed It!",
+      "link": "https://www.youtube.com/watch?v=HaoW-pxM_qQ",
+      "published": "2026-12-16T19:32:58+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Constitutional Carry DEAD in North Carolina?! 7 Republicans Just Killed It!"
+    },
+    {
+      "id": "02788144d111b6cf",
+      "title": "BREAKING NEWS!!! SUPREME COURT GRANTS CERT: MAGAZINE BAN CHALLENGE HEADS TO SCOTUS",
+      "link": "https://www.youtube.com/watch?v=_Cbq6zM53NE",
+      "published": "2026-12-16T18:00:09+00:00",
+      "source_id": "gun-guru",
+      "source_name": "Gun Guru",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "BREAKING NEWS!!! SUPREME COURT GRANTS CERT: MAGAZINE BAN CHALLENGE HEADS TO SCOTUS"
+    },
+    {
+      "id": "45656cdb2e4acb8a",
+      "title": "Anti-Gunners May Have Found a Loophole… And Gun Owners Could Pay",
+      "link": "https://www.youtube.com/watch?v=kysSrsvsLIQ",
+      "published": "2026-12-16T17:45:11+00:00",
+      "source_id": "atty-tom-grieve",
+      "source_name": "Atty Tom Grieve",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Anti-Gunners May Have Found a Loophole… And Gun Owners Could Pay"
+    },
+    {
+      "id": "7a6eb66653f48236",
+      "title": "Supreme Court Grants Review of Second Amendment Challenge to Ammo Magazine Bans",
+      "link": "https://thereload.com/supreme-court-grants-review-of-second-amendment-challenge-to-ammo-magazine-bans/",
+      "published": "2026-12-16T17:07:51+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "Court Case",
+      "tldr": "The nation's highest court has agreed to hear a challenge to limits on the size of ammunition magazines just two weeks after hearing oral arguments in a similar challenge to AR-15 bans."
+    },
+    {
+      "id": "f1815e162139c92d",
+      "title": "Supreme Court Agrees to Hear NRA Challenge to New Jersey’s Ban on Commonly Owned Magazines",
+      "link": "https://www.nraila.org/articles/20261216/supreme-court-agrees-to-hear-nra-challenge-to-new-jersey-s-ban-on-commonly-owned-magazines",
+      "published": "2026-12-16T16:21:28+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "FAIRFAX, Va. — The National Rifle Association of America today celebrated the U.S. Supreme Court’s decision to grant review in Davenport v. Association of New Jersey Rifle and Pistol Clubs (No…"
+    },
+    {
+      "id": "3e8b595e3eceb856",
+      "title": "The Crazy New Argument: Is the 2A Only for Christians? (The Founders Respond)",
+      "link": "https://www.youtube.com/watch?v=CaUGUobBJC0",
+      "published": "2026-12-16T14:45:28+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "The Crazy New Argument: Is the 2A Only for Christians? (The Founders Respond)"
+    },
+    {
+      "id": "c6c32d5f8e8815a0",
+      "title": "NASGW RENEWS SAF GOLD-LEVEL CORPORATE PARTNERSHIP",
+      "link": "https://saf.org/nasgw-renews-saf-gold-level-corporate-partnership/",
+      "published": "2026-12-16T14:40:17+00:00",
+      "source_id": "saf",
+      "source_name": "Second Amendment Foundation",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "BELLEVUE, Wash. — Dec. 16, 2026 — The National Association of Sporting Goods Wholesalers (NASGW), the association representing shooting sports wholesalers, manufacturers and their trade partners, has…"
+    },
     {
       "id": "7e204aee5ce3bfaf",
       "title": "Madison Called an Armed People an 'Advantage.' Here's Why That Still Matters #Shorts",
@@ -23,6 +100,28 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!"
+    },
+    {
+      "id": "107f5e6c30c46d7f",
+      "title": "No Guns for Abusers Act of 2026",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/11256",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Referred to the House Committee on the Judiciary."
+    },
+    {
+      "id": "139be66e68c0f488",
+      "title": "Keeping Guns from High-Risk Individuals Act",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/11444",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Referred to the House Committee on the Judiciary."
     },
     {
       "id": "7b0b7204f95efa14",
@@ -58,6 +157,17 @@
       "tldr": "Right To Silence Or A Lawyer? - One Is Way Better"
     },
     {
+      "id": "277e602e934a8500",
+      "title": "North Carolina: Permitless Carry Fails to Meet Override Threshold",
+      "link": "https://www.nraila.org/articles/20261215/north-carolina-permitless-carry-fails-to-meet-override-threshold",
+      "published": "2026-12-15T17:28:32+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Today, December 15, the North Carolina House took up a vote to override the veto on S50 - a bill that would have allow Permitless Carry in the Tar Heel State."
+    },
+    {
       "id": "9317aee655605554",
       "title": "Can A Cop Legally Lie To You And Get Away With It?",
       "link": "https://www.youtube.com/shorts/plVELBZPk7c",
@@ -78,6 +188,17 @@
       "source_type": "org",
       "category": "Court Case",
       "tldr": "BELLEVUE, Wash. — Dec. 15, 2026 — Just in time for a last-minute Christmas gift or stocking stuffer, the Second Amendment Foundation has launched its online retail store with all sales proceeds…"
+    },
+    {
+      "id": "e7687109716a1f12",
+      "title": "Ohio: Time Running Out to Override Governor's Veto of Pro-Gun Bill!",
+      "link": "https://www.nraila.org/articles/20261215/ohio-time-running-out-to-override-governors-veto-of-pro-gun-bill",
+      "published": "2026-12-15T14:34:48+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Time is running out to override Governor DeWine's veto of SB 278, a bill to strengthen preemption, expand carry and make improvements to transporting firearms."
     },
     {
       "id": "bd76ac9dd8f77e4e",
@@ -113,6 +234,17 @@
       "tldr": "Unanimous Suppressor & NFA Ruling Drops Immediately After Bad Precedent Trap! SCOTUS Review Denied!"
     },
     {
+      "id": "56e00a2d0ce537ef",
+      "title": "North Carolina: House Expected to Consider an Override Vote on Permitless Carry",
+      "link": "https://www.nraila.org/articles/20261214/north-carolina-house-expected-to-consider-an-override-vote-on-permitless-carry",
+      "published": "2026-12-15T00:54:03+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "As the 2026 legislature nears its final curtain call, leadership has called lawmakers back to Raleigh to address unfinished business."
+    },
+    {
       "id": "806212976c5376b9",
       "title": "DOJ Should Let the Switchblade Ruling Stand #Shorts",
       "link": "https://www.youtube.com/shorts/_nUMZUsGb3k",
@@ -122,6 +254,17 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "DOJ Should Let the Switchblade Ruling Stand #Shorts"
+    },
+    {
+      "id": "a0b997d687965d0e",
+      "title": "NRA Files Lawsuit Challenging Pennsylvania Law That Imposes a Lifetime Gun Ban Based Solely on a Doctor’s Certification",
+      "link": "https://www.nraila.org/articles/20261214/nra-files-lawsuit-challenging-pennsylvania-law-that-imposes-a-lifetime-gun-ban-based-solely-on-a-doctor-s-certification",
+      "published": "2026-12-14T22:14:25+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "Today, the National Rifle Association, together with three individual plaintiffs proceeding under pseudonyms, filed a lawsuit in the U.S. District Court for the Eastern District of Pennsylvania…"
     },
     {
       "id": "48f65e813948fbfa",
@@ -146,6 +289,17 @@
       "tldr": "He Stopped an Active Shooter… Now I'm His Lawyer"
     },
     {
+      "id": "57b918ad15c8fbec",
+      "title": "President Trump Signs Appropriations Package to Fund Government that Includes Protections for Veterans’ Second Amendment Rights",
+      "link": "https://www.nraila.org/articles/20261214/president-trump-signs-appropriations-package-to-fund-government-that-includes-protections-for-veterans-second-amendment-rights",
+      "published": "2026-12-14T18:45:21+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "On December 12th, President Donald Trump signed into law a bill that would keep the federal government open. While the majority of the bill will keep the government open until March 19th, lawmakers…"
+    },
+    {
       "id": "1e3f885a1ab9b58b",
       "title": "Ohio Says 18-Year-Olds Can't Carry. Here's Why That's Wrong #Shorts",
       "link": "https://www.youtube.com/shorts/bDK6X7OX47c",
@@ -155,6 +309,61 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Ohio Says 18-Year-Olds Can't Carry. Here's Why That's Wrong #Shorts"
+    },
+    {
+      "id": "3c84e70340f48d73",
+      "title": "Certiorari Denied in Daniel Defense Case as Lawfare Against Gun Industry Intensifies",
+      "link": "https://www.nraila.org/articles/20261214/certiorari-denied-in-daniel-defense-case-as-lawfare-against-gun-industry-intensifies",
+      "published": "2026-12-14T18:03:30+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "Last week, we reported on the opening of a new front in the never-ending campaign of lawfare against the firearms industry, with the November 23 filing of an anti-trust lawsuit against numerous…"
+    },
+    {
+      "id": "724e08ed05364509",
+      "title": "Schooled on the Facts: Report Finds Armed Teachers the Best Means of Protecting Schools",
+      "link": "https://www.nraila.org/articles/20261214/schooled-on-the-facts-report-finds-armed-teachers-the-best-means-of-protecting-schools",
+      "published": "2026-12-14T17:57:45+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "In Khaya v. Cook County, Ill., the latest Second Amendment case to be argued before the United States Supreme Court, the discussion on the alleged “unusual dangerousness” of AR-15 type rifles veered…"
+    },
+    {
+      "id": "1bd1f7ada40a87b1",
+      "title": "Anti-gun “Scholar” Says the Quiet Part Out Loud, Suggests Khaya Could be Ignored",
+      "link": "https://www.nraila.org/articles/20261214/anti-gun-scholar-says-the-quiet-part-out-loud-suggests-khaya-could-be-ignored",
+      "published": "2026-12-14T17:53:17+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "The U.S. Supreme Court is months away from issuing a decision in the Khaya v. Cook County case concerning the constitutional status of AR-15s and like guns."
+    },
+    {
+      "id": "59be3c7165e76af4",
+      "title": "Virginia Demolishes Carry Permit Reciprocity, While Expanding it for Camera Tickets and Tolls",
+      "link": "https://www.nraila.org/articles/20261214/virginia-demolishes-carry-permit-reciprocity-while-expanding-it-for-camera-tickets-and-tolls",
+      "published": "2026-12-14T17:45:07+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "It all must be part of Virginia Gov. Abigail Spanberger’s (D) “affordability” agenda. In early December, the Virginia State Police announced that the attorney general was unilaterally ending…"
+    },
+    {
+      "id": "8cdc8037d9ca00e7",
+      "title": "DOJ Loses Another Second Amendment Stalwart",
+      "link": "https://www.nraila.org/articles/20261214/doj-loses-another-second-amendment-stalwart",
+      "published": "2026-12-14T17:41:31+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Regulatory",
+      "tldr": "In November, we announced that Harmeet Dhillon and Robert Leider had chosen to leave the Trump administration’s Department of Justice (DoJ)."
     },
     {
       "id": "4fd1ab5ce7a8d2ac",
@@ -355,17 +564,6 @@
       "tldr": "Our Trip Inside the ATF's National Tracing Center and Reference Gun Collection"
     },
     {
-      "id": "310b82ecfe7f0f08",
-      "title": "Court Says You Have NO 2A Right to a Suppressor!",
-      "link": "https://www.youtube.com/watch?v=kQ2V4TCWtLs",
-      "published": "2026-12-11T22:32:00+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Court Says You Have NO 2A Right to a Suppressor!"
-    },
-    {
       "id": "e0ad90f3e04d3604",
       "title": "OH: Gov. DeWine VETOES Pro 2A Bill – Tell Leadership to Override Before Time Runs Out!",
       "link": "https://www.gunowners.org/oh12142026/",
@@ -388,6 +586,17 @@
       "tldr": "AR15s Safe? ... BUT Your Magazines May Not Be!"
     },
     {
+      "id": "95cea1e1e694405e",
+      "title": "Ohio: Governor Vetoes Strengthened Preemption Bill with New Carry Provisions",
+      "link": "https://www.nraila.org/articles/20261211/ohio-governor-vetoes-strengthened-preemption-bill-with-new-carry-provisions",
+      "published": "2026-12-11T20:29:28+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Governor Mike DeWine has vetoed SB 278, a bill to strengthen preemption, expand carry and make improvements to transporting firearms. The General Assembly can override the veto with a three-fifths…"
+    },
+    {
       "id": "5070b55eba03a7d7",
       "title": "Cops Say They Have A Warrant But Won't Show It",
       "link": "https://www.youtube.com/shorts/tI_AZBUPJ2U",
@@ -397,17 +606,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Cops Say They Have A Warrant But Won't Show It"
-    },
-    {
-      "id": "79c96f7e580e6ccb",
-      "title": "Oregon's Lone Dissent Gets Permit-to-Buy Exactly Right #Shorts",
-      "link": "https://www.youtube.com/shorts/OUbIBEbmUqw",
-      "published": "2026-12-11T18:41:45+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Oregon's Lone Dissent Gets Permit-to-Buy Exactly Right #Shorts"
     },
     {
       "id": "c7ef3f1c575bc6f9",
@@ -487,6 +685,17 @@
       "tldr": "New Gun Ban Test Incoming..."
     },
     {
+      "id": "e679f7630e7dbe86",
+      "title": "Pennsylvania: Gun Owners Enter Unchartered Territory Facing Anti-Gun Trifecta",
+      "link": "https://www.nraila.org/articles/20261210/pennsylvania-gun-owners-enter-unchartered-territory-facing-anti-gun-trifecta",
+      "published": "2026-12-10T18:00:19+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "News",
+      "tldr": "The Blue Tsunami that swept the November elections hit particularly hard in Pennsylvania as anti-gun majorities seized control of both chambers and the Governor’s Office."
+    },
+    {
       "id": "24448c03e27967a1",
       "title": "AR-15 Ban Is The Least Of Our Problems?!",
       "link": "https://www.youtube.com/shorts/KCCI4LOKJx8",
@@ -520,6 +729,17 @@
       "tldr": "BREAKING! Supreme Court Issuing Emergency Election Decision With Major Nationwide Implications!"
     },
     {
+      "id": "58455980f71e749f",
+      "title": "Missouri: Gun Bills Prominently Featured in Pre-Filing Ahead of Legislative Session",
+      "link": "https://www.nraila.org/articles/20261209/missouri-gun-bills-prominently-featured-in-pre-filing-ahead-of-legislative-session",
+      "published": "2026-12-09T22:19:40+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "With the 2027 legislative session four weeks away, several firearms-related bills have already been pre-filed in both the House and Senate."
+    },
+    {
       "id": "5e306170763b80d0",
       "title": "SAF FILES REPLY BRIEF WITH SUPREME COURT IN NEW YORK CITY STUN GUN BAN CASE",
       "link": "https://saf.org/saf-files-reply-brief-with-supreme-court-in-new-york-city-stun-gun-ban-case/",
@@ -529,6 +749,17 @@
       "source_type": "org",
       "category": "Court Case",
       "tldr": "BELLEVUE, Wash. — Dec. 9, 2026 — The Second Amendment Foundation (SAF) and its partners have filed a reply brief with the U.S. Supreme Court in Calce v. City of New York, a case challenging New York…"
+    },
+    {
+      "id": "26c5be728d847261",
+      "title": "Ohio: Strengthened Preemption Bill with New Carry Provisions Awaits Governor's Signature",
+      "link": "https://www.nraila.org/articles/20261209/ohio-strengthened-preemption-bill-with-new-carry-provisions-awaits-governors-signature",
+      "published": "2026-12-09T20:04:37+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "On November 18th, the Ohio legislature passed SB 278, to strengthen preemption, expand carry and make improvements to transporting firearms."
     },
     {
       "id": "d4c85c1823152dc5",
@@ -619,17 +850,6 @@
       "tldr": "Unanimous Suppressor & NFA Ruling Drops Immediately After Bad Precedent Trap! SCOTUS Review Sought!"
     },
     {
-      "id": "dc6cfa50a3cf2240",
-      "title": "Something Unexpected Just Happened at the Supreme Court… Every Gun Owner Should Hear This",
-      "link": "https://www.youtube.com/watch?v=cMeHXvUWYxY",
-      "published": "2026-12-07T18:30:57+00:00",
-      "source_id": "atty-tom-grieve",
-      "source_name": "Atty Tom Grieve",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Something Unexpected Just Happened at the Supreme Court… Every Gun Owner Should Hear This"
-    },
-    {
       "id": "f23d45c57273d94d",
       "title": "SAF, PARTNERS SEEK SUPREME COURT REVIEW IN STATEWIDE RIFLE, MAGAZINE CAPACITY BAN",
       "link": "https://saf.org/saf-partners-seek-supreme-court-review-in-statewide-rifle-magazine-capacity-ban/",
@@ -718,17 +938,6 @@
       "tldr": "At oral argument in Khaya v. Cook County, the Supreme Court focused heavily on its primary test for determining which firearms the Second Amendment protects."
     },
     {
-      "id": "46e4e542d188f0fd",
-      "title": "Podcast: Where Will SCOTUS Land on AR-15 Bans? (Ft. 2A Scholar David Kopel)",
-      "link": "https://thereload.com/podcast-where-will-scotus-land-on-ar-15-bans-ft-2a-scholar-david-kopel/",
-      "published": "2026-12-06T10:02:04+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "Plus, I give a report of what it looked like at the protest outside the Court during the arguments."
-    },
-    {
       "id": "dbb507e61f6b5508",
       "title": "BREAKING! Supreme Court Issuing Immediate Decision In Major Constitutional Rights Challenge!",
       "link": "https://www.youtube.com/watch?v=RbWaIRzYCZ0",
@@ -782,17 +991,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "SCOTUS Probably Tosses AR-15 Bans By 6-3"
-    },
-    {
-      "id": "c04fb52b5b46e763",
-      "title": "AR bans argued before United States Supreme Court",
-      "link": "https://saf.org/ar-bans-argued-before-united-states-supreme-court/",
-      "published": "2026-12-04T19:17:00+00:00",
-      "source_id": "saf",
-      "source_name": "Second Amendment Foundation",
-      "source_type": "org",
-      "category": "Court Case",
-      "tldr": "by Lee Williams The Unites States Supreme Court heard two challenges to bans of commonly owned rifles in Cook County, Illinois and Connecticut, Wednesday morning. Both of the cases were from the…"
     },
     {
       "id": "7bac8aa8c08c9454",
@@ -1145,17 +1343,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "UNBOXING! #secondamendment #military #gunguru #shorts"
-    },
-    {
-      "id": "8f681937ae58710b",
-      "title": "BREAKING: Cook County Tries to KILL Its SCOTUS Gun Case! Democrats Take Control & 2A Under Attack!",
-      "link": "https://www.youtube.com/watch?v=jxnNAoVNKgQ",
-      "published": "2026-11-08T13:17:11+00:00",
-      "source_id": "gun-guru",
-      "source_name": "Gun Guru",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "BREAKING: Cook County Tries to KILL Its SCOTUS Gun Case! Democrats Take Control & 2A Under Attack!"
     },
     {
       "id": "69ecefed6aca2971",
