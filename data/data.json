@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-17T17:22:25.737866+00:00",
-  "item_count": 135,
+  "generated_at": "2026-12-17T23:12:15.294612+00:00",
+  "item_count": 137,
   "items": [
+    {
+      "id": "58bbafb071b8a37f",
+      "title": "Poll: Americans Split on How SCOTUS Should Settle AR-15 Ban Case",
+      "link": "https://thereload.com/poll-americans-split-on-how-scotus-should-settle-ar-15-ban-case/",
+      "published": "2026-12-17T22:34:45+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "Court Case",
+      "tldr": "Americans are almost perfectly divided on what they want the Supreme Court of the United States (SCOTUS) to rule on \"assault weapons\" bans."
+    },
+    {
+      "id": "8fcf0e439f0d02f1",
+      "title": "Constitutional Carry Upgrade: Ohio House Override Fails - Who Is to Blame?",
+      "link": "https://www.youtube.com/watch?v=d1m8i9v80kE",
+      "published": "2026-12-17T21:45:42+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Constitutional Carry Upgrade: Ohio House Override Fails - Who Is to Blame?"
+    },
+    {
+      "id": "3f67ef7761b38db7",
+      "title": "Will SCOTUS Strike Down AR-15 & Magazine Bans? | Grant v. Higgins",
+      "link": "https://www.youtube.com/watch?v=79ZsOMBVyVs",
+      "published": "2026-12-17T20:36:40+00:00",
+      "source_id": "gun-guru",
+      "source_name": "Gun Guru",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Will SCOTUS Strike Down AR-15 & Magazine Bans? | Grant v. Higgins"
+    },
+    {
+      "id": "f8893ae086349768",
+      "title": "The Supreme Court Just Made A Surprise Move… And Gun Owners Might Be In Trouble",
+      "link": "https://www.youtube.com/watch?v=qf50ykoAmTQ",
+      "published": "2026-12-17T19:55:15+00:00",
+      "source_id": "atty-tom-grieve",
+      "source_name": "Atty Tom Grieve",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "The Supreme Court Just Made A Surprise Move… And Gun Owners Might Be In Trouble"
+    },
     {
       "id": "e834bb41f8526f2b",
       "title": "NEW Gun Laws Hit Jan 1! 4 States Get WORSE, 1 Gets BETTER",
@@ -12,6 +56,17 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "NEW Gun Laws Hit Jan 1! 4 States Get WORSE, 1 Gets BETTER"
+    },
+    {
+      "id": "ac6dbb6eb67a2722",
+      "title": "Ohio: 136th General Assembly Wraps Up Final Session",
+      "link": "https://www.nraila.org/articles/20261217/ohio-136th-general-assembly-wraps-up-final-session",
+      "published": "2026-12-17T14:08:12+00:00",
+      "source_id": "nra-ila",
+      "source_name": "NRA-ILA",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "This week, the Ohio General Assembly held the final scheduled day of its two-year session, closing out the 136th General Assembly."
     },
     {
       "id": "abf54e68dc3a2847",
@@ -78,6 +133,28 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "88% of Mass Shootings Happen Where You CAN'T Carry"
+    },
+    {
+      "id": "aa7879d04a03acf6",
+      "title": "Infant Formula Made in America Act of 2026",
+      "link": "https://www.congress.gov/bill/119th-congress/s/16",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Read twice and referred to the Committee on Finance."
+    },
+    {
+      "id": "f8f93caa1ed9740d",
+      "title": "Infant Formula Made in America Act of 2025",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/2008",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Referred to the House Committee on Ways and Means."
     },
     {
       "id": "b3a1ac46119ffd95",
@@ -531,17 +608,6 @@
       "tldr": "Plus, Duke University's Joseph Blocher joins the podcast to explain why Khaya's oral arguments might spell doom for the 'common use' test in gun ban cases."
     },
     {
-      "id": "a93ce2e2a54f2fae",
-      "title": "Run Over at Work, He Lived Because He Carried #Shorts",
-      "link": "https://www.youtube.com/shorts/A1ZDbnt5al4",
-      "published": "2026-12-13T01:35:46+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Run Over at Work, He Lived Because He Carried #Shorts"
-    },
-    {
       "id": "ce7f54fa28fc56ac",
       "title": "BREAKING! Supreme Court Issuing Immediate Decision In Major Constitutional Rights Challenge!",
       "link": "https://www.youtube.com/watch?v=w4fhM0UQoDo",
@@ -762,17 +828,6 @@
       "tldr": "BREAKING! Supreme Court Issuing Emergency Election Decision With Major Nationwide Implications!"
     },
     {
-      "id": "58455980f71e749f",
-      "title": "Missouri: Gun Bills Prominently Featured in Pre-Filing Ahead of Legislative Session",
-      "link": "https://www.nraila.org/articles/20261209/missouri-gun-bills-prominently-featured-in-pre-filing-ahead-of-legislative-session",
-      "published": "2026-12-09T22:19:40+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "With the 2027 legislative session four weeks away, several firearms-related bills have already been pre-filed in both the House and Senate."
-    },
-    {
       "id": "5e306170763b80d0",
       "title": "SAF FILES REPLY BRIEF WITH SUPREME COURT IN NEW YORK CITY STUN GUN BAN CASE",
       "link": "https://saf.org/saf-files-reply-brief-with-supreme-court-in-new-york-city-stun-gun-ban-case/",
@@ -806,17 +861,6 @@
       "tldr": "BELLEVUE, Wash. — Dec. 9, 2026 — The Second Amendment Foundation (SAF) has filed its reply brief with the U.S. Supreme Court in Defense Distributed v. Attorney General of New Jersey, a case…"
     },
     {
-      "id": "1845e7c50664c0e9",
-      "title": "Ninth Circuit Upholds California Open Carry Ban Despite Law’s Racist History",
-      "link": "https://thereload.com/ninth-circuit-upholds-california-open-carry-ban-despite-laws-racist-history/",
-      "published": "2026-12-09T10:00:16+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "The full Ninth Circuit Court of Appeals has decided the Golden State can prohibit people from openly carrying guns in public."
-    },
-    {
       "id": "7fa831e911a4582a",
       "title": "Supreme Court Unanimous Ruling With Major Nationwide & Constitutional Implications Up For Expansion!",
       "link": "https://www.youtube.com/watch?v=pAwkehAl8d0",
@@ -826,17 +870,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court Unanimous Ruling With Major Nationwide & Constitutional Implications Up For Expansion!"
-    },
-    {
-      "id": "916052e501d0367d",
-      "title": "“The Size Of The Magazine Is Dangerous”",
-      "link": "https://www.youtube.com/shorts/N9ICtm6nMEw",
-      "published": "2026-12-08T22:15:10+00:00",
-      "source_id": "atty-tom-grieve",
-      "source_name": "Atty Tom Grieve",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "“The Size Of The Magazine Is Dangerous”"
     },
     {
       "id": "9eec4515cafa88e9",
@@ -1310,17 +1343,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "2026 Blue Tsunami: What's Next for Connecticut Gun Owners? | 2A Roundtable"
-    },
-    {
-      "id": "f5dcf98fec8b1411",
-      "title": "Olight PL-X GL Unboxing | First Look at the Pistol Light #Shorts",
-      "link": "https://www.youtube.com/shorts/_t95L8pjFSY",
-      "published": "2026-11-08T13:40:45+00:00",
-      "source_id": "gun-guru",
-      "source_name": "Gun Guru",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "UNBOXING! #secondamendment #military #gunguru #shorts"
     },
     {
       "id": "69ecefed6aca2971",
