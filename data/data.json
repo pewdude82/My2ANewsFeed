@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-17T03:39:38.738812+00:00",
-  "item_count": 137,
+  "generated_at": "2026-12-17T10:38:30.244865+00:00",
+  "item_count": 138,
   "items": [
+    {
+      "id": "abf54e68dc3a2847",
+      "title": "Immigration Agent Who Killed Alex Pretti Charged with Murder, Said He Didn’t See Pretti’s Gun or Holster Before Firing",
+      "link": "https://thereload.com/immigration-agent-who-killed-alex-pretti-charged-with-murder-said-he-didnt-see-prettis-gun-or-holster-before-firing/",
+      "published": "2026-12-17T10:00:37+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "News",
+      "tldr": "A Minnesota prosecutor has filed charges against the Border Patrol agent who shot protester and gun-carrier Alex Pretti, revealing new details about the fatal incident."
+    },
+    {
+      "id": "d68ce015613f27e8",
+      "title": "OH: SB 278 Override Fails in the House by One Vote",
+      "link": "https://www.gunowners.org/oh12172026/",
+      "published": "2026-12-17T05:57:39+00:00",
+      "source_id": "goa",
+      "source_name": "Gun Owners of America",
+      "source_type": "org",
+      "category": "Legislation",
+      "tldr": "Last night, the Ohio Senate voted to override Governor DeWine’s veto of SB 278, the Freedom to Carry Act. But in the House, the override failed 59-36. It needed 60 votes. It lost by one vote. Every…"
+    },
     {
       "id": "84368d28fd5fb98c",
       "title": "National Parks Service Reaffirms Right to Carry Firearm as Lawful Purpose",
@@ -171,6 +193,17 @@
       "id": "107f5e6c30c46d7f",
       "title": "No Guns for Abusers Act of 2026",
       "link": "https://www.congress.gov/bill/119th-congress/hr/11256",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Referred to the House Committee on the Judiciary."
+    },
+    {
+      "id": "139be66e68c0f488",
+      "title": "Keeping Guns from High-Risk Individuals Act",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/11444",
       "published": "2026-12-16T00:00:00+00:00",
       "source_id": "congress-gov",
       "source_name": "Congress.gov",
@@ -938,17 +971,6 @@
       "tldr": "SCOTUS AR-15 Arguments: What the Justices REALLY Said | Gun Guru Live"
     },
     {
-      "id": "774081d8ea6eda55",
-      "title": "Analysis: SCOTUS Dives Deep into ‘Common Use’ Standard [Member Exclusive]",
-      "link": "https://thereload.com/analysis-scotus-dives-deep-into-common-use-standard-member-exclusive/",
-      "published": "2026-12-06T10:04:30+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "At oral argument in Khaya v. Cook County, the Supreme Court focused heavily on its primary test for determining which firearms the Second Amendment protects."
-    },
-    {
       "id": "dbb507e61f6b5508",
       "title": "BREAKING! Supreme Court Issuing Immediate Decision In Major Constitutional Rights Challenge!",
       "link": "https://www.youtube.com/watch?v=RbWaIRzYCZ0",
@@ -1277,17 +1299,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Can Civilians Handle the AR 15? A Veteran's Argument Examined"
-    },
-    {
-      "id": "608ccfe8e608b7b1",
-      "title": "Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry",
-      "link": "https://www.gunowners.org/gun-owners-of-americas-aidan-johnston-to-testify-before-congress-on-atfs-illegal-gun-registry/",
-      "published": "2026-11-18T16:36:29+00:00",
-      "source_id": "goa",
-      "source_name": "Gun Owners of America",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "FOR IMMEDIATE RELEASE November 18, 2026 Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry Springfield, VA – Gun Owners of America (GOA) is proud to…"
     },
     {
       "id": "e220224014401ed0",
