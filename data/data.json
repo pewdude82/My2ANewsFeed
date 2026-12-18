@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-18T02:53:27.429736+00:00",
-  "item_count": 137,
+  "generated_at": "2026-12-18T10:07:21.389095+00:00",
+  "item_count": 135,
   "items": [
+    {
+      "id": "f8d5c7ac8566225a",
+      "title": "Analysis: How Lower Courts Split on Ammo Magazine Bans [Member Exclusive]",
+      "link": "https://thereload.com/analysis-how-lower-courts-split-on-ammo-magazine-bans-member-exclusive/",
+      "published": "2026-12-18T10:02:00+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "Court Case",
+      "tldr": "The Supreme Court is set to resolve a circuit split over the constitutionality of ammunition magazine bans."
+    },
+    {
+      "id": "c3775f1320528936",
+      "title": "Newsletter: SCOTUS Takes Up Mag Ban Case",
+      "link": "https://thereload.com/newsletter-scotus-takes-up-mag-ban-case/",
+      "published": "2026-12-18T10:00:05+00:00",
+      "source_id": "the-reload",
+      "source_name": "The Reload",
+      "source_type": "journalism",
+      "category": "Court Case",
+      "tldr": "Plus, Duke Law's Joseph Blocher joins the podcast to discuss oral arguments in the Court's AR-15 ban case."
+    },
     {
       "id": "cc0a791879217f7f",
       "title": "The NFA Tax Went to Zero. So What Is the Registry For? #Shorts",
@@ -166,28 +188,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "88% of Mass Shootings Happen Where You CAN'T Carry"
-    },
-    {
-      "id": "aa7879d04a03acf6",
-      "title": "Infant Formula Made in America Act of 2026",
-      "link": "https://www.congress.gov/bill/119th-congress/s/16",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Read twice and referred to the Committee on Finance."
-    },
-    {
-      "id": "f8f93caa1ed9740d",
-      "title": "Infant Formula Made in America Act of 2025",
-      "link": "https://www.congress.gov/bill/119th-congress/hr/2008",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source_id": "congress-gov",
-      "source_name": "Congress.gov",
-      "source_type": "primary_legal",
-      "category": "Legislation",
-      "tldr": "Latest action: Referred to the House Committee on Ways and Means."
     },
     {
       "id": "b3a1ac46119ffd95",
@@ -773,17 +773,6 @@
       "tldr": "by Lee Williams The last time Jordan Derrick suffered a severe attack from his Multiple Sclerosis it was like he had a severe stroke, his wife Phoebe Derrick says. The entire left side of his body…"
     },
     {
-      "id": "ca53ce81a9619de3",
-      "title": "DOJ Declines to Appeal Federal Switchblade Ban Decision",
-      "link": "https://thereload.com/doj-declines-to-appeal-federal-switchblade-ban-decision/",
-      "published": "2026-12-11T00:05:09+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "Court Case",
-      "tldr": "The Department of Justice (DOJ) has missed the deadline to continue defending the Federal Switchblade Act (FSA) in the Fifth Circuit."
-    },
-    {
       "id": "1fd5bfd232eb3e95",
       "title": "They Conceded Your 2A Rights At the Supreme Court",
       "link": "https://www.gunowners.org/121026-2/",
@@ -826,17 +815,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "AR-15 Ban Is The Least Of Our Problems?!"
-    },
-    {
-      "id": "94f3584d715e58a1",
-      "title": "Smith & Wesson Raises Forecast After Sales Jump More Than 20 Percent",
-      "link": "https://thereload.com/smith-wesson-raises-forecast-after-sales-jump-more-than-20-percent/",
-      "published": "2026-12-10T02:17:06+00:00",
-      "source_id": "the-reload",
-      "source_name": "The Reload",
-      "source_type": "journalism",
-      "category": "News",
-      "tldr": "One of America's largest gun makers reported a significant sales boost in its most recent quarter and boosted its full-year revenue projection."
     },
     {
       "id": "851af88c5db22c62",
